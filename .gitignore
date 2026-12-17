@@ -1,0 +1,25 @@
+# Private build-time credentials
+secrets.h
+secrets.local.h
+private_config.h
+
+# Arduino / ESP32 build outputs
+.build/
+build/
+output/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.a
+*.core
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
