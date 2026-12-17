@@ -86,3 +86,4 @@ The Critical Event Log is separate: it is capped at 4 KB, rotates on the configu
 ## License
 
 No license is included yet. Add a license only after deciding what reuse and redistribution terms you want to allow.
+rajacyberdotnet2026
